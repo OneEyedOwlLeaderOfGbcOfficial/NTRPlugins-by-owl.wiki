@@ -1,6 +1,6 @@
 Welcome to this page. here i will explain on how to get my plugins working.
 
-the only plugin i currently provide is my self-made infinite cash plugin for ace combat AHL+. i hope you enjoy.
+this guide is taken to provide a example on how to install ntr plugins. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
  **                    **                            **   **                          
@@ -14,11 +14,17 @@ the only plugin i currently provide is my self-made infinite cash plugin for ace
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 **what is this?**
 
-this is a plugin for Ntr wich provides a cheat that glitches the cash system ingame making the prices to -cash.
+this is a collection of ntr plugins i provide.
 
 **what can i do with this?** 
 
-this glitch is so far usefull so you can actually buy everything you want to buy. see it as benefit for stumbling across my small project.
+cheating in games using boot ntr selector
+
+**Important notice!** 
+
+do *NOT* use the same title id for every game. as of the point i did this guide i used the only avaiable plugin made by me as example. make sure to look up the title id for the desired title. using plugins made for a different game is not recommendet! be sure to know this before you actually endanger your save-files. 
+
+*im not responsible for crashes,corruption or anything in this order as it could also be caused by your system having corrupted files on the sd-card*
 
 **how can i use this?**
 fist you are goin to need the boot ntr selector. (note ace combat AHL+ is a new nintendo 3ds exclusive,there is another game called ace combat ahl,wich has different gamecode but i will try to upload a cheat plugin for this aswell.)
